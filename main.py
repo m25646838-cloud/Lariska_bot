@@ -24,7 +24,7 @@ MODEL = os.getenv("AI_MODEL", "openai/gpt-4.1")
 ADMIN_ID = 123456789  # ⚠️ ВСТАВЬ СВОЙ TELEGRAM ID
 
 COMMON_PACKS = ["cmesharice", "Cmesharice_1", "Cmesharice_2", "malenkijChik1", "MalenkijCHik"]
-LARISKA_PACKS = ["Lariska_1", "Larka_2", "Larka_3", "Larka_4", "Larka_5",]
+LARISKA_PACKS = ["Lariska_1", "Larka_2", "Larka_3", "Larka_4", "Larka_5", "Larka_6", ]
 
 if not BOT_TOKEN or not PROXYAPI_KEY:
     print("❌ Ошибка: BOT_TOKEN или PROXYAPI_KEY не найдены!")
