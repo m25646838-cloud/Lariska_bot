@@ -216,7 +216,7 @@ async def process_bet(callback: CallbackQuery):
     value = dice.dice.value
 
     if value == 6:
-        update_user(user_id, coins=bet * 2, stars=3)
+    update_user(user_id, coins=bet * 2, stars=3)
     phrases = [
         f"🎉🎉 ДЖЕКПОТ! Выпало 6!\nТы получаешь: стикер Лариски + 3 ⭐ + {bet*2} 💰!",
         f"ОГО! ШЕСТЁРКА! 🎉 Лариска в шоке! Стикер + 3 ⭐ + {bet*2} 💰!",
@@ -236,7 +236,7 @@ elif value >= 3:
 else:
     update_user(user_id, coins=-bet)
     phrases = [
-        f"💀 Выпало {value}. Ты проиграл {bet} 💰.\nВот дебил!",
+        f"💀 Выпало {value}. Ты проиграл {bet} 💰.\nДебил! ",
         f"Выпало {value}... Минус {bet} 💰. Не повезло, ну и ладно 😏",
         f"Эх, {value}. Ты потерял {bet} 💰. В следующий раз повезёт!"
     ]
