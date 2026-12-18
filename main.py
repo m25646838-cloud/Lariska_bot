@@ -216,17 +216,32 @@ async def process_bet(callback: CallbackQuery):
     value = dice.dice.value
 
     if value == 6:
-        update_user(user_id, coins=bet * 2, stars=3)
-        text = f"🎉🎉 ДЖЕКПОТ! Выпало 6!\nТы получаешь: стикер Лариски + 3 ⭐ + {bet*2} 💰!"
-        sticker = get_random_sticker(LARISKA_PACK)
-    elif value >= 3:
-        update_user(user_id, coins=bet)
-        text = f"🎉 Выпало {value}! Ты выиграл {bet} 💰!\nНу и что ты думаешь!?😆"
-        sticker = get_random_sticker(COMMON_PACK)
-    else:
-        update_user(user_id, coins=-bet)
-        text = f"💀 Выпало {value}. Ты проиграл {bet} 💰.\nДебил! Всмысле!?"
-        sticker = None
+    update_user(user_id, coins=bet * 2, stars=3)
+    phrases = [
+        f"🎉🎉 ДЖЕКПОТ! Выпало 6!\nТы получаешь: стикер Лариски + 3 ⭐ + {bet*2} 💰!",
+        f"ОГО! ШЕСТЁРКА! 🎉 Лариска в шоке! Стикер + 3 ⭐ + {bet*2} 💰!",
+        f"ДЖЕКПОТ! 🎰 Ты сорвал куш: стикер Лариски, 3 ⭐ и {bet*2} 💰!"
+    ]
+    text = random.choice(phrases)
+    sticker = get_random_sticker(random.choice(LARISKA_PACKS))
+elif value >= 3:
+    update_user(user_id, coins=bet)
+    phrases = [
+        f"🎉 Выпало {value}! Ты выиграл {bet} 💰!\nНу и что ты думаешь!?😆",
+        f"Выпало {value}! +{bet} 💰! Неплохо, неплохо 😎",
+        f"О, {value}! Повезло! Забирай {bet} 💰! 😉"
+    ]
+    text = random.choice(phrases)
+    sticker = get_random_sticker(random.choice(COMMON_PACKS))
+else:
+    update_user(user_id, coins=-bet)
+    phrases = [
+        f"💀 Выпало {value}. Ты проиграл {bet} 💰.\nДебил! Всмысле!?",
+        f"Выпало {value}... Минус {bet} 💰. Не повезло, ну и ладно 😏",
+        f"Эх, {value}. Ты потерял {bet} 💰. В следующий раз повезёт!"
+    ]
+    text = random.choice(phrases)
+    sticker = None
 
     if sticker:
         await callback.message.answer_sticker(sticker)
