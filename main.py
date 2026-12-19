@@ -148,7 +148,7 @@ def main_menu():
          InlineKeyboardButton(text="🎲 Казино", callback_data="casino")],
         
          InlineKeyboardButton(text="💡 Совет дня", callback_data="advice")],
-        [InlineKeyboardButton(text="💎 Купить звёзды", callback_data="buystars")]
+        [InlineKeyboardButton(text="💎 Купить звёзды", callback_data="buystars")],
     ]
     return InlineKeyboardMarkup(inline_keyboard=kb)
 
