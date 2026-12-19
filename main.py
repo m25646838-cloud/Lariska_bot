@@ -238,7 +238,7 @@ async def process_bet(callback: CallbackQuery):
         sticker = get_random_sticker(random.choice(LARISKA_PACKS))
     elif value >= 3:
         update_user(user_id, coins=bet)
-    phrases = [
+        phrases = [
         f"🎉 Выпало {value}! Ты выиграл {bet} 💰!\nЛови свой выигрыш! 😎",
         f"Выпало {value}! +{bet} 💰! Держи, это тебе! 🤑",
         f"О, {value}! Повезло! Лови {bet} 💰! 😉",
