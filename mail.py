@@ -162,9 +162,9 @@ def casino_menu():
 
 def stars_menu():
     kb = [
-        [InlineKeyboardButton(text="30 ⭐ — 60 Stars (≈99 ₽)", callback_data="pay_30_60")],
-        [InlineKeyboardButton(text="80 ⭐ — 150 Stars (≈249 ₽)", callback_data="pay_80_150")],
-        [InlineKeyboardButton(text="180 ⭐ — 300 Stars (≈500 ₽)", callback_data="pay_180_300")],
+        [InlineKeyboardButton(text="30 ⭐", callback_data="pay_30_60"),
+         InlineKeyboardButton(text="80 ⭐", callback_data="pay_80_150"),
+         InlineKeyboardButton(text="180 ⭐", callback_data="pay_180_300")],
         [InlineKeyboardButton(text="⬅️ Назад", callback_data="back")]
     ]
     return InlineKeyboardMarkup(inline_keyboard=kb)
