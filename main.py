@@ -260,13 +260,6 @@ async def process_bet(callback: CallbackQuery):
     await callback.message.answer(text, reply_markup=main_menu())
     await callback.answer()
 
-
-
-    update_user(user_id, coins=-15)
-    await callback.answer("🎉 Стикер куплен! -15 💰", show_alert=True)
-    await callback.message.answer_sticker(sticker)
-    await callback.message.answer("Держи свой стикер! 😎", reply_markup=main_menu())
-
 # --- СОВЕТ ДНЯ ---
 @dp.callback_query(F.data == "advice")
 async def advice(callback: CallbackQuery):
