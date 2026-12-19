@@ -249,7 +249,7 @@ async def process_bet(callback: CallbackQuery):
     else:
         update_user(user_id, coins=-bet)
         phrases = [
-            f"💀 Выпало {value}. Ты проиграл {bet} 💰.\nДебил! Всмысле!?",
+            f"💀 Выпало {value}. Ты проиграл {bet} 💰.\nДебила! Как так-то!?",
             f"Выпало {value}... Минус {bet} 💰. Не повезло, ну и ладно 😏",
             f"Эх, {value}. Ты потерял {bet} 💰. В следующий раз повезёт!"
         ]
