@@ -146,7 +146,7 @@ def main_menu():
     kb = [
         [InlineKeyboardButton(text="💬 Общаться", callback_data="chat"),
          InlineKeyboardButton(text="🎲 Казино", callback_data="casino")],
-        [InlineKeyboardButton(text="🛍 Магазин", callback_data="shop"),
+        
          InlineKeyboardButton(text="💡 Совет дня", callback_data="advice")],
         [InlineKeyboardButton(text="💎 Купить звёзды", callback_data="buystars")]
     ]
@@ -261,33 +261,7 @@ async def process_bet(callback: CallbackQuery):
     await callback.message.answer(text, reply_markup=main_menu())
     await callback.answer()
 
-# --- МАГАЗИН ---
-@dp.callback_query(F.data == "shop")
-async def show_shop(callback: CallbackQuery):
-    user = get_user(callback.from_user.id)
-    kb = [
-        [InlineKeyboardButton(text="Купить стикер (15 💰)", callback_data="buy_sticker")],
-        [InlineKeyboardButton(text="⬅️ Назад", callback_data="back")]
-    ]
-    await callback.message.edit_text(
-        f"🛍 Магазин стикеров\nТвой баланс: {user[0]} 💰\n\nОбычный стикер — 15 💰",
-        reply_markup=InlineKeyboardMarkup(inline_keyboard=kb)
-    )
-    await callback.answer()
 
-@dp.callback_query(F.data == "buy_sticker")
-async def buy_sticker(callback: CallbackQuery):
-    user_id = callback.from_user.id
-    user = get_user(user_id)
-
-    if user[0] < 15:
-        await callback.answer("Не хватает 15 💰! Играй в казино.", show_alert=True)
-        return
-
-    sticker = get_random_sticker(random.choice(COMMON_PACKS))
-    if not sticker:
-        await callback.answer("Стикеры ещё не загружены.", show_alert=True)
-        return
 
     update_user(user_id, coins=-15)
     await callback.answer("🎉 Стикер куплен! -15 💰", show_alert=True)
