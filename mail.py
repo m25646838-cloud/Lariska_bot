@@ -23,8 +23,8 @@ PROXYAPI_KEY = os.getenv("PROXYAPI_KEY")
 MODEL = os.getenv("AI_MODEL", "openai/gpt-4.1")
 ADMIN_ID = 123456789  # ⚠️ ВСТАВЬ СВОЙ TELEGRAM ID
 
-COMMON_PACKS = ["cmesharice", "Cmesharice_1", "Cmesharice_2", "malenkijChik1", "MalenkijCHik"]
-LARISKA_PACKS = ["Lariska_1", "Larka_2", "Larka_3", "Larka_4"]
+COMMON_PACKS = ["cmesharice", "Cmesharice_1", "Cmesharice_2", "malenkijChik1", "MalenkijCHik", "ananas_01", "Graffiti_01", "Glamur_02", "Graffiti0_2", "Yappi_1", "Glamur_01", "Pozhelanie_1"]
+LARISKA_PACKS = ["Lariska_1", "Larka_2", "Larka_3", "Larka_4", "Priznanie_1", "Priznanie_2", "Priznanie_03", "Priznanie_4", "Priznanie_5", "Priznanie_05", "Priznanie_6", "Priznanie_06", "Priznanie_7", "Priznanie_07", "Priznanie_08", "Larka_5", "Larka_6"]
 
 if not BOT_TOKEN or not PROXYAPI_KEY:
     print("❌ Ошибка: BOT_TOKEN или PROXYAPI_KEY не найдены!")
