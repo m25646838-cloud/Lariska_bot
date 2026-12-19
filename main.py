@@ -154,9 +154,9 @@ def main_menu():
 def casino_menu():
     kb = [
         [InlineKeyboardButton(text="Ставка 2 💰", callback_data="bet_2"),
-         InlineKeyboardButton(text="Ставка 5 💰", callback_data="bet_5")],
-        [InlineKeyboardButton(text="Ставка 10 💰", callback_data="bet_10"),
-         InlineKeyboardButton(text="⬅️ Назад", callback_data="back")]
+         InlineKeyboardButton(text="Ставка 5 💰", callback_data="bet_5"),
+         InlineKeyboardButton(text="Ставка 10 💰", callback_data="bet_10")],
+        [InlineKeyboardButton(text="⬅️ Назад", callback_data="back")]
     ]
     return InlineKeyboardMarkup(inline_keyboard=kb)
 
