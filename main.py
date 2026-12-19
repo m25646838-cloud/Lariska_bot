@@ -145,10 +145,9 @@ async def load_sticker_pack(pack_name):
 def main_menu():
     kb = [
         [InlineKeyboardButton(text="💬 Общаться", callback_data="chat"),
-         InlineKeyboardButton(text="🎲 Казино", callback_data="casino")],
-        
+         InlineKeyboardButton(text="🎲 Казино", callback_data="casino")], 
         [InlineKeyboardButton(text="💡 Совет дня", callback_data="advice"),
-         InlineKeyboardButton(text="💎 Купить звёзды", callback_data="buystars")],
+         InlineKeyboardButton(text="💎 Купить звёзды", callback_data="buystars")]
     ]
     return InlineKeyboardMarkup(inline_keyboard=kb)
 
