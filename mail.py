@@ -23,8 +23,15 @@ PROXYAPI_KEY = os.getenv("PROXYAPI_KEY")
 MODEL = os.getenv("AI_MODEL", "openai/gpt-4.1")
 ADMIN_ID = 123456789  # ⚠️ ВСТАВЬ СВОЙ TELEGRAM ID
 
-COMMON_PACKS = ["cmesharice", "Cmesharice_1", "Cmesharice_2", "malenkijChik1", "MalenkijCHik", "ananas_01", "Graffiti_01", "Glamur_02", "Graffiti0_2", "Yappi_1", "Glamur_01", "Pozhelanie_1"]
-LARISKA_PACKS = ["Lariska_1", "Larka_2", "Larka_3", "Larka_4", "Priznanie_1", "Priznanie_2", "Priznanie_03", "Priznanie_4", "Priznanie_5", "Priznanie_05", "Priznanie_6", "Priznanie_06", "Priznanie_7", "Priznanie_07", "Priznanie_08", "Larka_5", "Larka_6"]
+COMMON_PACKS = ["cmesharice", "Yappi_01", "Cmesharice_1", "Cmesharice_2", "Yappi_3", "malenkijChik1", "Yappi_02", "MalenkijCHik", "Yappi_03", "ananas_01", "Yappi_0", "Glamur_02", "Yappi_1", "Glamur_01"]
+LARISKA_PACKS = [
+    "Priznanie_4", "Graffiti0_4", "Larka_5", "Priznanie_08",
+    "Graffiti_01", "Lariska_1", "Priznanie_2", "Graffiti0_6",
+    "Larka_3", "Priznanie_06", "Graffiti0_3", "Larka_6",
+    "Priznanie_1", "Graffiti0_5", "Larka_2", "Priznanie_05",
+    "Graffiti0_2", "Priznanie_7", "Larka_4", "Priznanie_03",
+    "Priznanie_5", "Priznanie_07", "Priznanie_6"
+]
 
 if not BOT_TOKEN or not PROXYAPI_KEY:
     print("❌ Ошибка: BOT_TOKEN или PROXYAPI_KEY не найдены!")
