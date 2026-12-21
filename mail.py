@@ -23,7 +23,7 @@ PROXYAPI_KEY = os.getenv("PROXYAPI_KEY")
 MODEL = os.getenv("AI_MODEL", "openai/gpt-4.1")
 ADMIN_ID = 123456789  # ⚠️ ВСТАВЬ СВОЙ TELEGRAM ID
 
-COMMON_PACKS = ["cmesharice", "Yappi_01", "Cmesharice_1", "Cmesharice_2", "Yappi_3", "malenkijChik1", "Yappi_02", "MalenkijCHik", "Yappi_03", "ananas_01", "Yappi_0", "Glamur_02", "Yappi_1", "Glamur_01"]
+COMMON_PACKS = ["Pozhelanie_1", "cmesharice", "Yappi_01", "Pozhelanie_01", "Cmesharice_1", "Cmesharice_2", "Yappi_3", "malenkijChik1", "Yappi_02", "MalenkijCHik", "Yappi_03", "ananas_01", "Yappi_0", "Glamur_02", "Yappi_1", "Glamur_01"]
 LARISKA_PACKS = [
     "Priznanie_4", "Graffiti0_4", "Larka_5", "Priznanie_08",
     "Graffiti_01", "Lariska_1", "Priznanie_2", "Graffiti0_6",
